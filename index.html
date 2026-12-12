@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AILERON Brand Assets</title>
+<meta name="description" content="Download AILERON logos, icons, logo animations and brand colors.">
+<link rel="icon" type="image/svg+xml" href="logos/icon-light.svg">
+<style>
+  :root {
+    --navy: #00196e;
+    --red: #dc231e;
+    --bg: #f5f6fa;
+    --card: #ffffff;
+    --text: #1b1f2e;
+    --muted: #5b6275;
+    --line: #dde1ec;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  a { color: var(--navy); }
+
+  /* Header */
+  .topbar {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+    padding: 0.75rem 2rem;
+    background: rgb(255 255 255 / 92%);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .topbar img { height: 28px; display: block; }
+  .topbar nav { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.9rem; }
+  .topbar nav a { text-decoration: none; color: var(--muted); font-weight: 500; }
+  .topbar nav a:hover { color: var(--navy); }
+  .topbar .gh { margin-left: auto; font-size: 0.85rem; }
+
+  .hero { padding: 3rem 2rem 1rem; max-width: 1200px; margin: 0 auto; }
+  .hero h1 { font-size: 2rem; margin: 0 0 0.5rem; color: var(--navy); }
+  .hero p { margin: 0; color: var(--muted); max-width: 46rem; }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 0 2rem 4rem; }
+  section { margin-top: 3rem; }
+  .section-head {
+    display: flex; align-items: end; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+    margin-bottom: 1rem;
+  }
+  .section-head h2 { font-size: 1.35rem; margin: 0; }
+  .section-head p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+  .grid {
+    display: grid; gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); }
+
+  .card {
+    background: var(--card); border-radius: var(--radius);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 8%);
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .preview {
+    display: grid; place-items: center; grid-template: 100% / 100%;
+    height: 180px; padding: 1.5rem;
+    background: #fff; border-bottom: 1px solid var(--line);
+  }
+  .preview.dark { background: var(--navy); }
+  .preview.checker {
+    background-color: #fff;
+    background-image:
+      linear-gradient(45deg, #eef0f5 25%, transparent 25%),
+      linear-gradient(-45deg, #eef0f5 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #eef0f5 75%),
+      linear-gradient(-45deg, transparent 75%, #eef0f5 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+  }
+  .preview img { width: 100%; height: 100%; min-height: 0; object-fit: contain; display: block; }
+  .preview a { display: contents; }
+  .body { padding: 0.9rem 1rem 1rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+  .body h3 { margin: 0; font-size: 0.95rem; }
+  .body .meta { font-size: 0.8rem; color: var(--muted); }
+
+  .dl { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.35rem;
+    font: inherit; font-size: 0.8rem; font-weight: 500;
+    padding: 0.35rem 0.7rem; border-radius: 999px;
+    border: 1px solid var(--line); background: #fff; color: var(--text);
+    text-decoration: none; cursor: pointer; white-space: nowrap;
+  }
+  .btn:hover { border-color: var(--navy); color: var(--navy); }
+  .btn small { color: var(--muted); font-weight: 400; }
+  .btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .btn.primary:hover { background: #0b2a94; color: #fff; }
+  .btn.primary small { color: rgb(255 255 255 / 75%); }
+  .btn[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .btn svg { width: 14px; height: 14px; }
+
+  /* Colors */
+  .swatch .chip { height: 120px; display: flex; align-items: end; padding: 0.75rem 1rem; color: #fff; font-weight: 600; }
+  .swatch dl { margin: 0; display: grid; grid-template-columns: auto 1fr auto; gap: 0.3rem 0.75rem; align-items: center; font-size: 0.85rem; }
+  .swatch dt { color: var(--muted); }
+  .swatch dd { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .copy { border: 0; background: none; cursor: pointer; color: var(--muted); padding: 0.15rem; border-radius: 4px; font-size: 0.75rem; }
+  .copy:hover { color: var(--navy); background: var(--bg); }
+
+  /* Animations */
+  .toolbar { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+  .toolbar select, .toolbar input {
+    font: inherit; font-size: 0.85rem; padding: 0.35rem 0.6rem;
+    border: 1px solid var(--line); border-radius: 8px; background: #fff; color: inherit;
+  }
+  .anim .preview { height: 150px; padding: 0; }
+  .anim iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .anim .texts { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+  .anim .texts .btn { padding: 0.2rem 0.55rem; font-size: 0.75rem; }
+  .empty { color: var(--muted); font-size: 0.9rem; }
+
+  /* Tools */
+  .tool { padding: 1.25rem; gap: 0.5rem; }
+  .tool h3 { margin: 0; }
+  .tool p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+  .notice {
+    background: var(--card); border-radius: var(--radius); padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 8%); font-size: 0.9rem;
+  }
+  .notice h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+  .notice ul { margin: 0.25rem 0 0; padding-left: 1.25rem; }
+
+  footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 2rem; border-top: 1px solid var(--line); }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 1.5rem; transform: translateX(-50%) translateY(150%);
+    background: var(--text); color: #fff; padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.85rem;
+    opacity: 0; transition: transform 0.2s ease, opacity 0.2s ease; pointer-events: none;
+  }
+  .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+  @media (max-width: 600px) {
+    .topbar, .hero, main { padding-left: 1rem; padding-right: 1rem; }
+    .topbar .gh { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="./"><img src="logos/logo-light-aileron-projects.svg" alt="AILERON Projects"></a>
+  <nav>
+    <a href="#icons">Icons</a>
+    <a href="#logos">Logos</a>
+    <a href="#colors">Colors</a>
+    <a href="#animations">Animations</a>
+    <a href="#design">Design sheets</a>
+    <a href="#tools">Tools</a>
+  </nav>
+  <a class="gh" href="https://github.com/aileron-projects/brand-assets">GitHub</a>
+</header>
+
+<div class="hero">
+  <h1>Brand Assets</h1>
+  <p>Official logos, icons, logo animations and brand colors of AILERON.
+    Pick the light version for light backgrounds and the dark version for dark backgrounds.</p>
+  <div class="dl" style="margin-top:1.25rem">
+    <a class="btn primary" href="https://github.com/aileron-projects/brand-assets/archive/refs/heads/main.zip">Download all (ZIP)</a>
+  </div>
+</div>
+
+<main>
+  <section id="icons">
+    <div class="section-head"><div><h2>Icons</h2><p>The symbol only. Use it for favicons, avatars and small spaces.</p></div></div>
+    <div class="grid" data-kind="icon"></div>
+  </section>
+
+  <section id="logos">
+    <div class="section-head"><div><h2>Logos</h2><p>The symbol and the wordmark.</p></div></div>
+    <div class="grid wide" data-kind="logo"></div>
+  </section>
+
+  <section id="colors">
+    <div class="section-head"><div><h2>Brand colors</h2><p>AILERON uses 2 basic brand colors.</p></div></div>
+    <div class="grid" id="swatches"></div>
+  </section>
+
+  <section id="animations">
+    <div class="section-head">
+      <div>
+        <h2>Logo animations</h2>
+        <p>Pure CSS + SVG snippets. Paste the downloaded HTML into your page as it is.
+          See the <a href="logo-animations/">animation gallery</a> for descriptions and use cases.</p>
+      </div>
+      <div class="toolbar">
+        <input id="anim-filter" type="search" placeholder="Filter…" aria-label="Filter animations">
+        <select id="anim-text" aria-label="Wordmark">
+          <option value="">All wordmarks</option>
+          <option value="aileron">AILERON</option>
+          <option value="aileron-gateway">AILERON Gateway</option>
+          <option value="aileron-projects">AILERON Projects</option>
+        </select>
+        <button class="btn" id="anim-theme" aria-pressed="false">Dark background</button>
+      </div>
+    </div>
+    <div class="grid" id="anim-grid"></div>
+  </section>
+
+  <section id="design">
+    <div class="section-head"><div><h2>Design sheets</h2><p>Construction and reference sheets (Inkscape SVG).</p></div></div>
+    <div class="grid wide" data-kind="other"></div>
+  </section>
+
+  <section id="tools">
+    <div class="section-head"><div><h2>Tools</h2></div></div>
+    <div class="grid">
+      <a class="card tool body" href="qr-code/generator.html" style="text-decoration:none;color:inherit">
+        <h3>QR code generator</h3>
+        <p>Create QR codes with the AILERON icon in the brand colors.</p>
+      </a>
+      <a class="card tool body" href="logo-animations/" style="text-decoration:none;color:inherit">
+        <h3>Logo animation gallery</h3>
+        <p>All animations with descriptions, recommended use cases and live previews.</p>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="notice">
+      <h2>Usage &amp; trademarks</h2>
+      <p>AILERON Gateway trademarks are registered in Japan:</p>
+      <ul>
+        <li><a href="https://www.j-platpat.inpit.go.jp/c1801/TR/JP-2023-094167/40/en">JP-2023-094167</a></li>
+        <li><a href="https://www.j-platpat.inpit.go.jp/c1801/TR/JP-2023-094168/40/en">JP-2023-094168</a></li>
+      </ul>
+      <p style="margin-top:0.75rem">Do not change the colors, proportions or shapes of the logos.
+        The files in this repository are distributed under the <a href="LICENSE">LICENSE</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; AILERON Projects</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  const DL_ICON = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>';
+  const TEXT_LABEL = { "aileron": "AILERON", "aileron-gateway": "AILERON Gateway", "aileron-projects": "AILERON Projects", "icon": "Icon" };
+  // Asset list. Add a line here when a file is added to logos/ or logo-animations/embed/.
+  // PNG: [file name, width, height]. SVG: [file name].
+  const LOGOS = [
+    ["brand-colors.svg"],
+    ["icon-light.svg"], ["icon-light-256px.png", 256, 235], ["icon-light-512px.png", 512, 470], ["icon-light-1024px.png", 1024, 940],
+    ["icon-dark.svg"], ["icon-dark-256.png", 256, 235], ["icon-dark-512.png", 512, 470], ["icon-dark-1024.png", 1024, 940],
+    ["icon-set.svg"], ["icon-wing-design.svg"],
+    ["logo-light-aileron.svg"], ["logo-light-aileron.png", 1024, 198],
+    ["logo-light-aileron-gateway.svg"], ["logo-light-aileron-gateway.png", 2048, 225],
+    ["logo-light-aileron-projects.svg"], ["logo-light-aileron-projects.png", 1994, 225],
+    ["logo-dark-aileron.svg"], ["logo-dark-aileron.png", 1024, 198],
+    ["logo-dark-aileron-gateway.svg"], ["logo-dark-aileron-gateway.png", 2048, 225],
+    ["logo-dark-aileron-projects.svg"], ["logo-dark-aileron-projects.png", 1994, 225],
+  ];
+  // Animation name -> wordmarks (logo-animations/embed/{name}--{wordmark}.html).
+  const ALL = ["aileron", "aileron-gateway", "aileron-projects"];
+  const ANIMATIONS = Object.fromEntries([
+    "aileron", "assemble", "bank", "barrier", "climb", "cockpit", "constellation", "contrail",
+    "doors", "draw", "flow", "formation", "gateway", "glitch", "grow", "handshake", "heartbeat",
+    "hover", "ingress", "landing", "launch", "looping", "merge", "orbit", "packet", "pipeline",
+    "planets", "puzzle", "relay", "roll", "routing", "scroll", "shield", "shine", "shuffle",
+    "signal", "sonicboom", "splitflap", "strobe", "takeoff", "turbulence", "typewriter",
+    "unlock", "warp", "wave", "windtunnel",
+  ].map((n) => [n, ALL]).concat([["loader", ["icon"]]]));
+
+  const COLORS = [
+    { name: "AILERON Navy", hex: "#00196e" },
+    { name: "AILERON Red", hex: "#dc231e" },
+  ];
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fileName = (p) => p.split("/").pop();
+  const titleCase = (s) => s.split("-").map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+
+  const toastEl = $("#toast");
+  let toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove("show"), 1600);
+  }
+  async function copy(text, label) {
+    try { await navigator.clipboard.writeText(text); toast(`Copied ${label}`); }
+    catch { toast("Copy failed"); }
+  }
+
+  function dlButton(file, label, primary) {
+    return `<a class="btn${primary ? " primary" : ""}" href="${esc(file.path)}" download="${esc(fileName(file.path))}">${DL_ICON}${esc(label)}</a>`;
+  }
+
+  // ---- Logos & icons -------------------------------------------------------
+  // icon-light.svg, icon-light-512px.png and icon-light-512.png all belong to "icon-light".
+  function groupLogos(files) {
+    const groups = new Map();
+    for (const f of files) {
+      const base = fileName(f.path).replace(/\.(svg|png)$/, "").replace(/-\d+(px)?$/, "");
+      if (!groups.has(base)) groups.set(base, { base, svg: null, pngs: [] });
+      const g = groups.get(base);
+      if (f.path.endsWith(".svg")) g.svg = f; else g.pngs.push(f);
+    }
+    for (const g of groups.values()) g.pngs.sort((a, b) => (a.size?.[0] ?? 0) - (b.size?.[0] ?? 0));
+    return [...groups.values()];
+  }
+
+  function logoTitle(base) {
+    let m = base.match(/^icon-(light|dark)$/);
+    if (m) return { kind: "icon", title: `Icon — ${titleCase(m[1])}`, theme: m[1] };
+    m = base.match(/^logo-(light|dark)-(.+)$/);
+    if (m) return { kind: "logo", title: `${TEXT_LABEL[m[2]] ?? titleCase(m[2])} — ${titleCase(m[1])}`, theme: m[1] };
+    return { kind: "other", title: titleCase(base), theme: null };
+  }
+
+  function renderLogos(files) {
+    const groups = groupLogos(files).map((g) => ({ ...g, ...logoTitle(g.base) }));
+    // light before dark, then by name
+    groups.sort((a, b) => (a.theme === b.theme ? a.base.localeCompare(b.base) : a.theme === "light" ? -1 : 1));
+    for (const g of groups) {
+      if (g.base === "brand-colors") continue; // shown in the Colors section
+      const grid = document.querySelector(`[data-kind="${g.kind}"]`);
+      const previewSrc = (g.svg ?? g.pngs.at(-1)).path;
+      const cls = g.theme === "dark" ? "dark" : g.theme === "light" ? "" : "checker";
+      const buttons = [];
+      if (g.svg) buttons.push(dlButton(g.svg, "SVG", true));
+      for (const p of g.pngs) buttons.push(dlButton(p, p.size ? `PNG ${p.size[0]}×${p.size[1]}` : "PNG"));
+      grid.insertAdjacentHTML("beforeend", `
+        <article class="card">
+          <div class="preview ${cls}"><a href="${esc(previewSrc)}" target="_blank" rel="noopener"><img src="${esc(previewSrc)}" alt="${esc(g.title)}" loading="lazy"></a></div>
+          <div class="body">
+            <h3>${esc(g.title)}</h3>
+            <div class="meta">${g.theme ? `For ${g.theme === "light" ? "light" : "dark"} backgrounds` : esc(fileName(previewSrc))}</div>
+            <div class="dl">${buttons.join("")}</div>
+          </div>
+        </article>`);
+    }
+  }
+
+  // ---- Colors --------------------------------------------------------------
+  function renderColors() {
+    const grid = $("#swatches");
+    for (const c of COLORS) {
+      const n = parseInt(c.hex.slice(1), 16);
+      const rgb = `rgb(${n >> 16}, ${(n >> 8) & 255}, ${n & 255})`;
+      const rows = [["HEX", c.hex.toUpperCase()], ["RGB", rgb]];
+      grid.insertAdjacentHTML("beforeend", `
+        <article class="card swatch">
+          <div class="chip" style="background:${c.hex}">${esc(c.name)}</div>
+          <div class="body"><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd><button class="copy" data-copy="${esc(v)}">Copy</button>`).join("")}</dl></div>
+        </article>`);
+    }
+    const sheet = { path: "logos/brand-colors.svg" };
+    grid.insertAdjacentHTML("beforeend", `
+      <article class="card">
+        <div class="preview checker"><img src="${sheet.path}" alt="Brand colors sheet" loading="lazy"></div>
+        <div class="body"><h3>Brand colors sheet</h3><div class="dl" id="colors-dl"></div></div>
+      </article>`);
+  }
+
+  // ---- Animations ----------------------------------------------------------
+  const snippetCache = new Map();
+  async function snippet(path) {
+    if (!snippetCache.has(path)) snippetCache.set(path, fetch(path).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }));
+    return snippetCache.get(path);
+  }
+
+  let darkAnim = false;
+  function frameDoc(html) {
+    return `<!DOCTYPE html><html${darkAnim ? ' data-theme="dark"' : ""}><head><meta charset="utf-8"><style>
+      html,body{margin:0;height:100%;background:${darkAnim ? "#00196e" : "#fff"}}
+      body{display:grid;place-items:center;padding:20px 24px;box-sizing:border-box;overflow:hidden}
+      body>svg{max-height:100%;width:100%}
+    </style></head><body>${html}</body></html>`;
+  }
+
+  async function loadFrame(card) {
+    const iframe = $("iframe", card);
+    try { iframe.srcdoc = frameDoc(await snippet(card.dataset.path)); }
+    catch { iframe.srcdoc = "<p style='font:13px system-ui;color:#888;text-align:center'>Preview unavailable</p>"; }
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { io.unobserve(e.target); e.target.dataset.loaded = "1"; loadFrame(e.target); }
+  }, { rootMargin: "200px" });
+
+  function renderAnimations(files) {
+    const byName = new Map();
+    for (const f of files) {
+      const [name, text] = fileName(f.path).replace(/\.html$/, "").split("--");
+      if (!byName.has(name)) byName.set(name, []);
+      byName.get(name).push({ ...f, text });
+    }
+    const order = ["aileron", "aileron-gateway", "aileron-projects", "icon"];
+    const grid = $("#anim-grid");
+    for (const [name, variants] of [...byName].sort((a, b) => a[0].localeCompare(b[0]))) {
+      variants.sort((a, b) => order.indexOf(a.text) - order.indexOf(b.text));
+      const first = variants[0];
+      grid.insertAdjacentHTML("beforeend", `
+        <article class="card anim" data-name="${esc(name)}" data-path="${esc(first.path)}">
+          <div class="preview"><iframe title="${esc(titleCase(name))} animation" sandbox="allow-same-origin"></iframe></div>
+          <div class="body">
+            <h3>${esc(titleCase(name))}</h3>
+            <div class="texts" role="group" aria-label="Wordmark">
+              ${variants.map((v) => `<button class="btn" data-path="${esc(v.path)}" data-text="${esc(v.text)}" aria-pressed="${v === first}">${esc(TEXT_LABEL[v.text] ?? v.text)}</button>`).join("")}
+            </div>
+            <div class="dl">
+              <a class="btn primary" data-role="download" href="${esc(first.path)}" download="${esc(fileName(first.path))}">${DL_ICON}HTML</a>
+              <button class="btn" data-role="copy">Copy code</button>
+              <button class="btn" data-role="replay">Replay</button>
+            </div>
+          </div>
+        </article>`);
+    }
+    grid.querySelectorAll(".anim").forEach((c) => io.observe(c));
+    filterAnimations();
+  }
+
+  function selectVariant(card, btn) {
+    card.querySelectorAll(".texts .btn").forEach((b) => b.setAttribute("aria-pressed", b === btn));
+    card.dataset.path = btn.dataset.path;
+    const a = $('[data-role="download"]', card);
+    a.href = btn.dataset.path;
+    a.download = fileName(btn.dataset.path);
+    if (card.dataset.loaded) loadFrame(card);
+  }
+
+  function filterAnimations() {
+    const q = $("#anim-filter").value.trim().toLowerCase();
+    const text = $("#anim-text").value;
+    let shown = 0;
+    for (const card of document.querySelectorAll(".anim")) {
+      const buttons = [...card.querySelectorAll(".texts .btn")];
+      const match = buttons.find((b) => !text || b.dataset.text === text);
+      const visible = card.dataset.name.includes(q) && !!match;
+      card.hidden = !visible;
+      if (visible) {
+        shown++;
+        if (text && match.getAttribute("aria-pressed") !== "true") selectVariant(card, match);
+      }
+    }
+    let empty = $("#anim-empty");
+    if (!shown && !empty) $("#anim-grid").insertAdjacentHTML("afterend", '<p class="empty" id="anim-empty">No animations match.</p>');
+    if (shown && empty) empty.remove();
+  }
+
+  $("#anim-grid").addEventListener("click", async (e) => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    const card = btn.closest(".anim");
+    if (btn.dataset.text) selectVariant(card, btn);
+    else if (btn.dataset.role === "replay") loadFrame(card);
+    else if (btn.dataset.role === "copy") {
+      try { copy(await snippet(card.dataset.path), "HTML snippet"); } catch { toast("Copy failed"); }
+    }
+  });
+  $("#anim-filter").addEventListener("input", filterAnimations);
+  $("#anim-text").addEventListener("change", filterAnimations);
+  $("#anim-theme").addEventListener("click", (e) => {
+    darkAnim = !darkAnim;
+    e.currentTarget.setAttribute("aria-pressed", darkAnim);
+    document.querySelectorAll(".anim .preview").forEach((p) => p.classList.toggle("dark", darkAnim));
+    document.querySelectorAll('.anim[data-loaded]').forEach(loadFrame);
+  });
+
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-copy]");
+    if (b) copy(b.dataset.copy, b.dataset.copy);
+  });
+
+  // ---- Boot ----------------------------------------------------------------
+  renderColors();
+  const logoFiles = LOGOS.map(([name, w, h]) => ({ path: `logos/${name}`, size: w ? [w, h] : null }));
+  renderLogos(logoFiles);
+  $("#colors-dl").innerHTML = dlButton({ path: "logos/brand-colors.svg" }, "SVG", true);
+  renderAnimations(Object.entries(ANIMATIONS).flatMap(([name, texts]) =>
+    texts.map((t) => ({ path: `logo-animations/embed/${name}--${t}.html` }))));
+})();
+</script>
+</body>
+</html>

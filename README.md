@@ -1,2 +1,3 @@
-# brand-resources
-AILERON brand resources such as logos.
+# Brand Assets
+
+AILERON brand assets repository.
